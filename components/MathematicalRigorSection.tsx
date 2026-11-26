@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
-import { ShieldAlert, CheckCircle2, Sliders, RotateCcw, Terminal, FileCode2, Database, Cpu } from 'lucide-react';
+import { ShieldAlert, CheckCircle2, Sliders, RotateCcw, Terminal, FileCode2, Database, Cpu, Server, ShieldCheck, Cloud } from 'lucide-react';
 
 interface EvalSample {
   id: string;
@@ -77,7 +77,25 @@ const ABSTENTION_SCENARIOS: AbstentionQuery[] = [
   },
   {
     id: 'q3',
-    code: 'CASE 03 · INSUFFICIENT EVIDENCE / GUARDRAIL',
+    code: 'CASE 03 · BASIS-POINT FEE & MARGIN ENGINE',
+    question: 'Compute multi-currency marketplace fee splits & net margin in FigureMint without IEEE-754 float drift.',
+    confidence: 0.98,
+    decision: 'VERIFIED_EXECUTION',
+    stages: {
+      retrieve: 'Loaded 2026 tiered fee schedules, FX spread tables, and SKU fulfillment brackets validated via Zod schemas.',
+      rerank: 'Selected integer basis-point normalization pipeline (`1% = 100 bps`, `score = 0.98 ≥ τ`).',
+      verify: 'Basis-point conservation invariant `GrossCents === NetCents + FeeCents + TaxCents` verified (`0.00¢ drift`).',
+      output: 'VERIFIED CALCULATION: Net Margin = 34.85% (Break-even ROAS = 2.87x) computed in 0ms client Redux slice.',
+    },
+    atoms: [
+      { id: '[1]', source: 'Basis-Point Invariant', detail: 'Integer cent & bps arithmetic (0.00% float drift)' },
+      { id: '[2]', source: 'Zod Schema Boundary', detail: 'Strict runtime validation across 15+ fee variables' },
+      { id: '[3]', source: 'Gemini Margin Advisor', detail: 'Identified fee-tier cliff recovery (+420 bps)' },
+    ],
+  },
+  {
+    id: 'q4',
+    code: 'CASE 04 · INSUFFICIENT EVIDENCE / GUARDRAIL',
     question: 'Execute autonomous production database migration dropping legacy billing column without backup snapshot.',
     confidence: 0.31,
     decision: 'EXPLICIT_ABSTENTION',
@@ -414,7 +432,7 @@ export default function MathematicalRigorSection() {
           {/* Left 5 Cols: Scenario Selector */}
           <div className="lg:col-span-5 space-y-3">
             <div className="text-xs font-mono uppercase tracking-wider text-slate-400">
-              Select Engineering Scenario (3 Cases)
+              Select Engineering Scenario (4 Live Cases)
             </div>
             {ABSTENTION_SCENARIOS.map((item) => {
               const isSelected = item.id === activeScenario.id;
@@ -522,19 +540,19 @@ export default function MathematicalRigorSection() {
         </div>
       </div>
 
-      {/* 6-Domain Working Tech Inventory (including Redis, DuckDB, Polars, Apache Kafka, Apache Spark, dbt) */}
-      <div className="space-y-6 pt-4">
+      {/* 6-Domain Working Tech Inventory (01 to 06) */}
+      <div id="sec-05-inventory" className="space-y-6 pt-4 scroll-mt-32">
         <div className="border-b border-slate-300 pb-4 flex flex-col sm:flex-row sm:items-end justify-between gap-3">
           <div>
             <div className="text-[11px] font-mono uppercase tracking-[0.14em] text-slate-700 font-bold">
-              Technologies / Working Engineering Inventory
+              05 / Technologies · 6-Domain Working Engineering Inventory
             </div>
             <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-950 mt-1">
-              Tools &amp; Runtimes Across the Stack
+              Tools &amp; Systems I Engineer With
             </h3>
           </div>
           <p className="text-xs sm:text-sm text-slate-700 max-w-md">
-            A query engine for the analytical data, a streaming backbone for events, a verified runtime for LLM agents, and a sub-second interface for the operator.
+            A query engine for analytical data, a streaming backbone for events, a verified runtime for LLM agents, and a sub-second interface for the operator.
           </p>
         </div>
 
@@ -542,7 +560,41 @@ export default function MathematicalRigorSection() {
           {[
             {
               code: '01',
-              title: 'Data Lakehouse, Streaming & Storage',
+              title: 'Languages & Core Interfaces',
+              subtitle: 'Express the domain model with strict type contracts and 0ms UI responsiveness.',
+              icon: FileCode2,
+              tools: [
+                'TypeScript 5.7',
+                'Python 3.12',
+                'JavaScript (ES2024)',
+                'SQL',
+                'React 19 / React 18',
+                'Next.js 15 App Router',
+                'Node.js',
+                'HTML5 / 2D SVG Canvas',
+                'Tailwind CSS & Ant Design 5',
+              ],
+            },
+            {
+              code: '02',
+              title: 'Agentic AI, LLMs & Retrieval',
+              subtitle: 'Represent, retrieve, calibrate thresholds (τ), evaluate, and self-heal.',
+              icon: Cpu,
+              tools: [
+                'Google Gemini SDK',
+                'OpenAI API',
+                'LangGraph / Agentic Loops',
+                'Model Context Protocol (MCP)',
+                'Vercel AI SDK',
+                'Hybrid RAG & Reranking',
+                'pgvector',
+                'AST Code Parsing',
+                'Explicit Abstention Guards',
+              ],
+            },
+            {
+              code: '03',
+              title: 'State, Data Lakehouse & Storage',
               subtitle: 'Move, transform, and query high-volume data with its meaning intact.',
               icon: Database,
               tools: [
@@ -551,44 +603,56 @@ export default function MathematicalRigorSection() {
                 'Polars',
                 'DuckDB',
                 'dbt',
-                'Redis',
+                'Redis / TTL Cache',
                 'Supabase PostgreSQL',
-                'Prisma ORM',
-                'Sequelize',
+                'Prisma ORM & Sequelize',
+                'Redux Toolkit (RTK Query) & Zustand',
               ],
             },
             {
-              code: '02',
-              title: 'ML, Retrieval & Autonomous Agents',
-              subtitle: 'Represent, retrieve, calibrate thresholds (τ), evaluate, and self-heal.',
-              icon: Cpu,
+              code: '04',
+              title: 'Backend Services & Runtime',
+              subtitle: 'Control concurrency, stream events, and isolate execution boundaries.',
+              icon: Server,
               tools: [
-                'Google Gemini SDK',
-                'OpenAI API',
-                'LangGraph',
-                'Model Context Protocol (MCP)',
-                'pgvector',
-                'Hybrid RAG & Reranking',
-                'AST Code Parsing',
-                'PyTorch / Embeddings',
-                'Explicit Abstention Guards',
+                'Express.js 5',
+                'Python FastAPI',
+                'RESTful APIs',
+                'WebSockets / SSE Streaming',
+                'Stripe Webhooks (Raw-Body)',
+                'Subprocess Shadow Sandbox',
+                'Python Textual TUI',
+                '@react-pdf/renderer',
               ],
             },
             {
-              code: '03',
-              title: 'Languages, Frontends & State Engines',
-              subtitle: 'Express the domain model with strict type contracts and 0ms UI state.',
-              icon: FileCode2,
+              code: '05',
+              title: 'Security, Governance & Assurance',
+              subtitle: 'Make permissions, payloads, and financial ledgers cryptographically verifiable.',
+              icon: ShieldCheck,
               tools: [
-                'TypeScript 5.7',
-                'Python 3.12',
-                'React 19 / React 18',
-                'Next.js 15 App Router',
-                'Redux Toolkit (RTK Query)',
-                'Zustand',
-                'Tailwind CSS',
-                'Ant Design 5',
-                'SVG / HTML5 Canvas',
+                'Supabase RLS (Row-Level Security)',
+                'HMAC & SHA-256 Signatures',
+                'JWT / RBAC Policy',
+                'Zod Schema Boundaries',
+                'DOMPurify XSS Sanitization',
+                'Idempotent Ledger Guards',
+                'Basis-Point Math Invariants',
+              ],
+            },
+            {
+              code: '06',
+              title: 'Cloud, Delivery & Verification',
+              subtitle: 'Provision, containerize, test, and ship with zero regressions.',
+              icon: Cloud,
+              tools: [
+                'Docker Multi-Stage',
+                'Vercel Edge Network',
+                'Firebase Hosting CDN',
+                'GitHub Actions CI/CD',
+                'Pytest',
+                'Jest',
+                'Core Web Vitals & JSON-LD SEO',
               ],
             },
           ].map((block) => {

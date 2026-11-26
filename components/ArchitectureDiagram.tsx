@@ -47,10 +47,10 @@ export default function ArchitectureDiagram() {
         <div>
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-mono font-bold liquid-pill-violet text-slate-950 mb-2">
             <Layers className="w-3.5 h-3.5 text-slate-800" />
-            5-Tier Full-Stack &amp; AI Systems Schematic &bull; Redux Synchronized
+            5-Tier / 16-Component Reference Architecture &bull; Redux Synchronized
           </div>
           <h3 className="text-xl sm:text-2xl font-bold text-slate-950 tracking-tight">
-            Production Distributed Architecture
+            Systems Thinking: 16 Components Across 5 Production Tiers
           </h3>
         </div>
 

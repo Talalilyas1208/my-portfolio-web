@@ -4,7 +4,7 @@ import React from 'react';
 import Link from 'next/link';
 import { personalData } from '@/data/portfolioData';
 import { ArrowRight, Github, Linkedin, Bot, Layers, Mail, MapPin, Cpu, Terminal } from 'lucide-react';
-import HeroPortraitCard from '@/components/HeroPortraitCard';
+import HeroBlueprintSchematic from '@/components/HeroBlueprintSchematic';
 import HeroStatsGrid from '@/components/HeroStatsGrid';
 
 const aiLoopSteps = [
@@ -116,7 +116,7 @@ export default function Hero() {
             </div>
           </div>
 
-          <HeroPortraitCard />
+          <HeroBlueprintSchematic />
         </div>
 
         <HeroStatsGrid />
