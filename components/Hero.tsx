@@ -49,18 +49,18 @@ export default function Hero() {
               <div className="flex items-center justify-between gap-2 mb-2.5">
                 <div className="flex items-center gap-2 text-xs font-mono font-bold text-slate-950 uppercase tracking-wider">
                   <Terminal className="w-4 h-4 text-slate-800" />
-                  The Core AI Engineering Differentiator
+                  Autonomous Verification &amp; Code Healing
                 </div>
                 <span className="hidden sm:inline-flex text-[10px] font-mono px-2.5 py-0.5 rounded-full liquid-pill-amber text-slate-950 font-bold">
                   84.6% Auto-Fix Rate
                 </span>
               </div>
               <p className="text-sm sm:text-base text-slate-900 font-medium leading-relaxed">
-                Most developers build UI dashboards with React. I have also engineered an{' '}
+                Alongside production React &amp; Next.js applications, I engineer{' '}
                 <strong className="text-slate-950 font-bold underline decoration-slate-900 underline-offset-4">
-                  autonomous LLM agent that self-heals code
+                  autonomous LLM agents that verify and self-heal code
                 </strong>{' '}
-                in real-time — observing breakages, extracting AST context, and validating sandboxed test passes before applying patches.
+                — observing test breakages, extracting AST context, and validating patches in an isolated sandbox before committing.
               </p>
               <div className="flex flex-wrap items-center gap-2 pt-4 mt-3 border-t border-slate-200">
                 {aiLoopSteps.map((item) => (

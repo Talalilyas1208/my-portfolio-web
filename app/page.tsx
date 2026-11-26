@@ -42,7 +42,7 @@ export default function HomePage() {
       <StickySectionIndex />
 
       <SmoothLazyReveal>
-        <TechnicalRulerDivider station="STA 100" label="ENGINEERING CALIBRATION" />
+        <TechnicalRulerDivider station="STA 100" label="KEY BENCHMARKS" />
         <DialMetricGauges />
       </SmoothLazyReveal>
 
@@ -54,21 +54,21 @@ export default function HomePage() {
 
       <div id="sec-02-expertise" className="scroll-mt-32">
         <SmoothLazyReveal>
-          <TechnicalRulerDivider station="STA 150" label="01-07 INTERACTIVE EXPERTISE MATRIX" />
+          <TechnicalRulerDivider station="STA 150" label="ENGINEERING DISCIPLINES" />
           <InteractiveExpertiseExplorer />
         </SmoothLazyReveal>
       </div>
 
       <div id="sec-03-methods" className="scroll-mt-32">
         <SmoothLazyReveal>
-          <TechnicalRulerDivider station="STA 200" label="MATHEMATICAL & EVALUATION RIGOR" />
+          <TechnicalRulerDivider station="STA 200" label="METHODS & EVALUATION" />
           <MathematicalRigorSection />
         </SmoothLazyReveal>
       </div>
 
       <div id="sec-04-architecture" className="scroll-mt-32">
         <SmoothLazyReveal>
-          <TechnicalRulerDivider station="STA 300" label="5-TIER / 16-NODE SYSTEMS TOPOLOGY" />
+          <TechnicalRulerDivider station="STA 300" label="REFERENCE ARCHITECTURE" />
           <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <ArchitectureDiagram />
           </section>
@@ -76,17 +76,17 @@ export default function HomePage() {
       </div>
 
       <SmoothLazyReveal>
-        <TechnicalRulerDivider station="STA 400" label="PLANETARY TECH ORBIT" />
+        <TechnicalRulerDivider station="STA 400" label="RUNTIME ECOSYSTEM" />
         <TechOrbitSystem />
       </SmoothLazyReveal>
 
       <SmoothLazyReveal>
-        <TechnicalRulerDivider station="STA 500" label="COMPETENCY RADAR" />
+        <TechnicalRulerDivider station="STA 500" label="CAPABILITY PROFILE" />
         <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <SectionHeading
-            eyebrow="Interactive Competency Matrix"
-            title="Multiaxial Competency Radar & Deep Skill Matrix"
-            description="Evaluate technical capabilities across autonomous AI workflows, React frontend engineering, Redux state normalization, and distributed cloud microservices."
+            eyebrow="Technical Depth Across the Stack"
+            title="Engineering Capabilities & Domain Breakdown"
+            description="Practical experience across calibrated AI systems, lakehouse data pipelines, React & Next.js frontend architectures, and cloud deployment."
             align="center"
           />
           <CompetencyRadarChart />

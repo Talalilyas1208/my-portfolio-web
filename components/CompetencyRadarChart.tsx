@@ -33,14 +33,14 @@ export default function CompetencyRadarChart() {
         <div>
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-mono font-bold liquid-pill-violet text-slate-950 mb-2">
             <Activity className="w-3.5 h-3.5 text-slate-800" />
-            Multiaxial Competency Radar &bull; Redux Synchronized
+            Engineering Capabilities Across 6 Core Domains
           </div>
           <h3 className="text-xl sm:text-2xl font-bold text-slate-950 tracking-tight">
-            6-Axis Technical Proficiency Matrix
+            Cross-Disciplinary Engineering Profile
           </h3>
         </div>
         <div className="text-xs font-mono text-slate-800 font-semibold liquid-glass-subtle px-3.5 py-1.5 rounded-2xl border border-slate-200 self-start md:self-auto">
-          State Synced &bull; Hover to evaluate
+          Select a domain to inspect stack &amp; production scope
         </div>
       </div>
 

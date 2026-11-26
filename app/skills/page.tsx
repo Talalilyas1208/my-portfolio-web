@@ -55,22 +55,22 @@ export default function SkillsPage() {
       </div>
 
       <SmoothLazyReveal>
-        <TechnicalRulerDivider station="STA 050" label="MATHEMATICAL & EVALUATION RIGOR" />
+        <TechnicalRulerDivider station="STA 050" label="METHODS & EVALUATION" />
         <MathematicalRigorSection />
       </SmoothLazyReveal>
 
       <SmoothLazyReveal>
-        <TechnicalRulerDivider station="STA 100" label="MULTIAXIAL RADAR" />
+        <TechnicalRulerDivider station="STA 100" label="CAPABILITY PROFILE" />
         <CompetencyRadarChart />
       </SmoothLazyReveal>
 
       <SmoothLazyReveal>
-        <TechnicalRulerDivider station="STA 200" label="ORBITAL STACK" />
+        <TechnicalRulerDivider station="STA 200" label="RUNTIME ECOSYSTEM" />
         <TechOrbitSystem />
       </SmoothLazyReveal>
 
       <SmoothLazyReveal>
-        <TechnicalRulerDivider station="STA 300" label="TAXONOMY MATRIX" />
+        <TechnicalRulerDivider station="STA 300" label="DOMAIN BREAKDOWN" />
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {skillGroupsData.map((group, idx) => (
             <SkillCategoryCard key={idx} group={group} />

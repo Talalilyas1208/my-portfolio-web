@@ -16,9 +16,9 @@ export default function HomeFlagshipSection() {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8" id="projects">
         <div className="relative space-y-8">
           <SectionHeading
-            eyebrow="Flagship AI Agent"
-            title="Autonomous AI Code-Fixer & Test Runner"
-            description="The core differentiator: an autonomous closed-loop agent that continuously monitors source code, captures runtime regressions, extracts AST context, and validates sandboxed fixes before committing."
+            eyebrow="Selected System · SYS-01"
+            title="Autonomous Gemini Code-Fixer & Test Runner"
+            description="An event-driven developer agent that monitors source trees, captures runtime regressions, extracts AST symbol context, and validates patches inside an isolated test sandbox before committing."
           />
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
@@ -28,10 +28,10 @@ export default function HomeFlagshipSection() {
             <div className="lg:col-span-5 space-y-3">
               <div className="flex items-center justify-between px-1">
                 <span className="flex items-center gap-1.5 text-xs font-mono text-slate-950 font-bold">
-                  <Terminal className="w-3.5 h-3.5 text-slate-800" /> Multi-File AI IDE Workbench
+                  <Terminal className="w-3.5 h-3.5 text-slate-800" /> Repair Loop Implementation
                 </span>
                 <span className="text-[10px] font-mono text-slate-950 liquid-pill-emerald px-2.5 py-0.5 rounded-full font-bold">
-                  LIVE AI DAEMON
+                  PYTHON · AST · PYTEST
                 </span>
               </div>
               <LiveAgentTerminal />

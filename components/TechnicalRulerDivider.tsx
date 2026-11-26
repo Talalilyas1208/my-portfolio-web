@@ -36,7 +36,7 @@ export default function TechnicalRulerDivider({
           <span className="w-1.5 h-1.5 rounded-full bg-slate-800" />
         </div>
         <span className="text-[10px] font-mono text-slate-700 font-bold tracking-widest uppercase">
-          AI · SYNC
+          SECTION
         </span>
       </div>
     </div>

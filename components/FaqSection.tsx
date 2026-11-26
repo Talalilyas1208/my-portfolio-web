@@ -31,9 +31,9 @@ export default function FaqSection() {
       <JsonLd data={faqSchema} />
 
       <SectionHeading
-        eyebrow="Local & Global Search FAQ"
-        title="Frequently Asked Questions & Hiring Guide"
-        description="Key information for recruiters, engineering leaders, and local clients looking to hire Muhammad Talal in Sargodha, Pakistan, or globally."
+        eyebrow="Engineering & Collaboration FAQ"
+        title="Frequently Asked Questions"
+        description="Common questions regarding engineering scope, autonomous AI systems, full-stack architecture, and remote availability."
       />
 
       <div className="space-y-3.5 max-w-4xl mx-auto">

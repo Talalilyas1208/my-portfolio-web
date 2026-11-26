@@ -118,7 +118,7 @@ export default function HeroBlueprintSchematic() {
                 </span>
               </div>
               <div className="text-[11px] font-mono text-slate-600">
-                ARCHITECTURAL BLUEPRINT SCHEMATIC · 3 SYSTEMS
+                AI &amp; FULL-STACK SYSTEMS ENGINEER
               </div>
             </div>
           </div>

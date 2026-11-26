@@ -44,9 +44,9 @@ export default function ProjectsPage() {
     <div className="pt-28 sm:pt-36 pb-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
       <JsonLd data={collectionJsonLd} />
       <SectionHeading
-        eyebrow="Redux-Powered Portfolio"
-        title="Featured Projects & Deep-Dive Case Studies"
-        description="Search in real-time or filter by engineering domain. Click 'Quick Preview' for instant 0ms architecture metrics, or explore the complete case study."
+        eyebrow="Engineering Case Studies"
+        title="Selected Systems & Production Architecture"
+        description="Filter by engineering domain or inspect each system's problem statement, data model, verification invariants, and implementation details."
       />
 
       <SmoothLazyReveal>

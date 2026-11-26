@@ -48,7 +48,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
         {project.keyDifferentiator && (
           <div className="p-4 rounded-2xl liquid-pill-amber text-xs sm:text-sm text-slate-900">
             <span className="font-bold text-slate-950 font-mono block mb-1">
-              Engineering Differentiator:
+              Architectural Mechanism:
             </span>
             <p className="leading-relaxed">{project.keyDifferentiator}</p>
           </div>

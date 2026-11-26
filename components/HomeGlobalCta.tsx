@@ -12,13 +12,13 @@ export default function HomeGlobalCta() {
             <div className="space-y-2">
               <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs font-mono font-semibold liquid-pill-emerald text-slate-950">
                 <MapPin className="w-3.5 h-3.5 text-slate-800" />
-                🌐 Worldwide Remote &bull; Global AI &amp; React Engineering
+                Worldwide Remote &bull; AI, Data &amp; Full-Stack Engineering
               </div>
               <h2 className="text-2xl sm:text-3xl font-bold text-slate-950 tracking-tight">
-                Global AI &amp; Full-Stack React Software Engineering
+                AI Systems, Lakehouse Data &amp; Full-Stack React Engineering
               </h2>
               <p className="text-sm text-slate-700 max-w-2xl leading-relaxed font-sans">
-                Looking for world-class software &amp; AI engineering talent for your team or startup? Muhammad Talal delivers cutting-edge autonomous AI pipelines, Google Gemini &amp; OpenAI integrations, and modern React 18/Next.js 14 web applications with 100% type safety and sub-second Core Web Vitals across US, European, and Asian timezones.
+                Available for engineering roles and technical consulting across US, European, and Asian timezones. I build calibrated LLM and RAG pipelines, streaming data services (Kafka, Spark, Polars, DuckDB, dbt, Redis), and Next.js 15 / React 19 applications backed by PostgreSQL.
               </p>
             </div>
 

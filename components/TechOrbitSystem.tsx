@@ -32,13 +32,13 @@ export default function TechOrbitSystem() {
         <div className="space-y-2 max-w-2xl mx-auto">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs font-mono font-bold liquid-pill-violet text-slate-950">
             <Cpu className="w-3.5 h-3.5 text-slate-800" />
-            Planetary Tech Orbit &bull; Redux Synchronized
+            Core Stack &amp; Runtime Ecosystem
           </div>
           <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-950 tracking-tight">
-            Integrated Technology Universe
+            Production Technology Stack
           </h3>
           <p className="text-xs sm:text-sm text-slate-800 font-sans leading-relaxed">
-            Concentric planetary rings rotating across AI agents, React architecture, and containerized backend systems. Hover over any node to dispatch live Redux telemetry.
+            Core languages, streaming data engines, calibrated LLM runtimes, and frontend frameworks used across production deployments.
           </p>
         </div>
 
