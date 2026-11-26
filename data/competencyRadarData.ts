@@ -14,12 +14,21 @@ export interface CompetencyAxis {
 export const competencyAxes: CompetencyAxis[] = [
   {
     id: 'ai-agents',
-    name: 'AI & Agentic Systems',
-    score: 95,
+    name: 'AI & Evaluation Rigor',
+    score: 96,
     color: '#0F172A',
     icon: Bot,
-    stack: 'Gemini 1.5 · AST Parsers · Closed-Loop Healers · Multi-Turn Prompts · LangChain',
-    details: 'Formal BS in AI; autonomous closed-loop debugging and self-healing agent pipelines with 84.6% resolution rate.',
+    stack: 'Attn(Q,K,V) · Threshold τ Calibration · Precision/Recall · Explicit Abstention · LangGraph · Gemini',
+    details: 'Formal BS in AI; calibrated retrieval pipelines, temporal anti-leakage checks, and closed-loop code-healing agents.',
+  },
+  {
+    id: 'databases',
+    name: 'Lakehouse & Data Eng',
+    score: 91,
+    color: '#334155',
+    icon: Database,
+    stack: 'Apache Kafka · Apache Spark · Polars · DuckDB · dbt · Redis · Supabase PostgreSQL',
+    details: 'High-throughput streaming ingestion, zero-copy Arrow/Polars analytics, in-process DuckDB OLAP, and dbt SQL lineage.',
   },
   {
     id: 'react-frontend',
@@ -51,19 +60,10 @@ export const competencyAxes: CompetencyAxis[] = [
   {
     id: 'devops-cloud',
     name: 'DevOps & Containerization',
-    score: 85,
+    score: 88,
     color: '#1E293B',
     icon: Wrench,
     stack: 'Docker · GitHub Actions CI/CD · Vercel Edge · Firebase Hosting · Jest / PyTest',
     details: 'Sandboxed code execution environments, reproducible test harnesses, and automated zero-downtime deployment pipelines.',
-  },
-  {
-    id: 'databases',
-    name: 'Databases & Persistence',
-    score: 86,
-    color: '#334155',
-    icon: Database,
-    stack: 'PostgreSQL · Supabase RLS · Prisma · Sequelize · Redis Cache · IndexedDB',
-    details: 'ACID transactional schemas, relational indexing, memory caching layers, and client-side draft persistence.',
   },
 ];

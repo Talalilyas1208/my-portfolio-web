@@ -6,6 +6,7 @@ import { Bot, Layers, Database, Cloud, Cpu } from 'lucide-react';
 
 const iconsMap: Record<string, React.ElementType> = {
   'AI & Agentic Systems': Bot,
+  'Data Engineering & Lakehouse': Database,
   'Frontend Engineering': Layers,
   'State & Networking': Cpu,
   'Backend & Databases': Database,
@@ -14,6 +15,7 @@ const iconsMap: Record<string, React.ElementType> = {
 
 const categoryColors: Record<string, { pill: string; icon: string }> = {
   'AI & Agentic Systems': { pill: 'liquid-pill-violet text-slate-950', icon: 'text-slate-800' },
+  'Data Engineering & Lakehouse': { pill: 'liquid-pill-emerald text-slate-950', icon: 'text-slate-800' },
   'Frontend Engineering': { pill: 'liquid-pill-primary text-slate-950', icon: 'text-slate-800' },
   'State & Networking': { pill: 'liquid-pill-amber text-slate-950', icon: 'text-slate-800' },
   'Backend & Databases': { pill: 'liquid-pill-emerald text-slate-950', icon: 'text-slate-800' },

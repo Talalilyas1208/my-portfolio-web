@@ -17,23 +17,23 @@ export const innerOrbitTechs: TechItem[] = [
 ];
 
 export const middleOrbitTechs: TechItem[] = [
+  { name: 'Apache Kafka', category: 'Event Streaming', experience: 'High-Throughput Logs' },
+  { name: 'Apache Spark', category: 'Distributed Compute', experience: 'Batch & Stream ETL' },
+  { name: 'Polars & DuckDB', category: 'OLAP & Arrow', experience: 'In-Process Analytics' },
+  { name: 'dbt', category: 'SQL Lineage', experience: 'Analytics Engineering' },
+  { name: 'Redis', category: 'In-Memory Store', experience: 'Sub-ms TTL Cache' },
   { name: 'Redux Toolkit', category: 'State Engine', experience: 'Enterprise Scale' },
-  { name: 'FastAPI', category: 'Async Python', experience: 'High Throughput' },
-  { name: 'Docker', category: 'Sandboxing', experience: 'Containerized CI' },
-  { name: 'PostgreSQL', category: 'Relational DB', experience: 'ACID Transactions' },
-  { name: 'Tailwind CSS', category: 'Liquid UI', experience: 'Design Systems' },
-  { name: 'AST Parser', category: 'Code Analysis', experience: 'Static Syntax Trees' },
 ];
 
 export const outerOrbitTechs: TechItem[] = [
-  { name: 'LangChain', category: 'Agent Chains' },
-  { name: 'Supabase', category: 'Edge Backend' },
-  { name: 'Jest / Testing', category: 'Unit & E2E' },
+  { name: 'LangGraph & MCP', category: 'Agentic Graphs' },
+  { name: 'Supabase & pgvector', category: 'Vector + RLS DB' },
+  { name: 'FastAPI', category: 'Async Python' },
+  { name: 'Docker', category: 'Sandboxed CI' },
+  { name: 'Tailwind CSS', category: 'Architectural UI' },
+  { name: 'AST Parser', category: 'Syntax Verification' },
+  { name: 'Threshold τ Eval', category: 'Precision & Recall' },
   { name: 'GitHub Actions', category: 'Automated CI/CD' },
-  { name: 'Vercel Edge', category: 'Serverless CDN' },
-  { name: 'WebSockets', category: 'Real-time Streams' },
-  { name: 'REST / GraphQL', category: 'API Protocol' },
-  { name: 'Redis Cache', category: 'In-Memory Store' },
 ];
 
 export const allTechs = [...innerOrbitTechs, ...middleOrbitTechs, ...outerOrbitTechs];

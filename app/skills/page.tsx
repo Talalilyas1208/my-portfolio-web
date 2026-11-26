@@ -4,6 +4,7 @@ import dynamic from 'next/dynamic';
 import SectionHeading from '@/components/SectionHeading';
 import TechnicalRulerDivider from '@/components/TechnicalRulerDivider';
 import SkillCategoryCard from '@/components/SkillCategoryCard';
+import MathematicalRigorSection from '@/components/MathematicalRigorSection';
 import SmoothLazyReveal from '@/components/SmoothLazyReveal';
 import LazyLoadingPlaceholder from '@/components/LazyLoadingPlaceholder';
 import { skillGroupsData } from '@/data/portfolioData';
@@ -52,6 +53,11 @@ export default function SkillsPage() {
           Holding a formal Bachelor of Science in Artificial Intelligence (BS AI), Talal bridges the gap between raw LLM capabilities (Gemini, OpenAI) and production software systems—building autonomous agents that don&apos;t just chat, but execute, verify, and heal code deterministically.
         </p>
       </div>
+
+      <SmoothLazyReveal>
+        <TechnicalRulerDivider station="STA 050" label="MATHEMATICAL & EVALUATION RIGOR" />
+        <MathematicalRigorSection />
+      </SmoothLazyReveal>
 
       <SmoothLazyReveal>
         <TechnicalRulerDivider station="STA 100" label="MULTIAXIAL RADAR" />

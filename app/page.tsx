@@ -4,6 +4,7 @@ import Hero from '@/components/Hero';
 import DialMetricGauges from '@/components/DialMetricGauges';
 import TechnicalRulerDivider from '@/components/TechnicalRulerDivider';
 import HomeFlagshipSection from '@/components/HomeFlagshipSection';
+import MathematicalRigorSection from '@/components/MathematicalRigorSection';
 import HomeProjectsSection from '@/components/HomeProjectsSection';
 import HomeExperienceSnapshot from '@/components/HomeExperienceSnapshot';
 import HomeGlobalCta from '@/components/HomeGlobalCta';
@@ -43,6 +44,11 @@ export default function HomePage() {
 
       <SmoothLazyReveal>
         <HomeFlagshipSection />
+      </SmoothLazyReveal>
+
+      <SmoothLazyReveal>
+        <TechnicalRulerDivider station="STA 200" label="MATHEMATICAL & EVALUATION RIGOR" />
+        <MathematicalRigorSection />
       </SmoothLazyReveal>
 
       <SmoothLazyReveal>
